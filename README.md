@@ -1,6 +1,6 @@
 ![Wasil Nadeem, AI/ML Engineer](banner.png)
 
-I'm an AI/ML engineer in Islamabad. I build AI products end to end: training and evaluating the model, putting it behind an API, and shipping the app people actually use, from computer vision and document AI to LLM agents, RAG and voice assistants.
+I'm an AI/ML engineer, building AI products end to end: training and evaluating the model, putting it behind an API, and shipping the app people actually use, from computer vision and document AI to LLM agents, RAG and voice assistants.
 
 I test every model on data it never saw during training and write the numbers down honestly, including what doesn't work yet.
 
