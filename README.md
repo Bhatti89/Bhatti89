@@ -24,8 +24,14 @@ Each repository has the results, screenshots and architecture. The source code i
 | **[DocuMind](https://github.com/Bhatti89/documind)** | Document AI for invoices, receipts and Pakistani utility bills, with payables and tax register | 96.8% field accuracy · deep learning OCR + layout model |
 | **[ShelfSense](https://github.com/Bhatti89/shelfsense)** | Retail AI: shelf scanner, store camera, demand forecast, churn and a RAG + SQL copilot | YOLO11 mAP@50 0.941 (from 0.384) · churn AUC 0.90 |
 | **[RentVoice](https://github.com/Bhatti89/rentvoice)** | Voice agent that answers rental calls, searches listings and books viewings | Vapi · n8n workflows · PostgreSQL |
+| **[DriveWorth](https://github.com/Bhatti89/driveworth)** | Used car and bike pricing for Pakistan, with deal check, price forecast and a chat assistant | 96.7% accuracy on 22,500 held-out listings · gradient boosting |
 
-**Data and BI:** [Credit card dashboard](https://github.com/Bhatti89/Credit_Card_Financial_Dashboard) · [HR analytics](https://github.com/Bhatti89/HR-Analytics-Dashboard) · [Store sales analysis](https://github.com/Bhatti89/Excel_Vrinda_Store_Analysis) · [Music store SQL](https://github.com/Bhatti89/SQL_Music_Store_Analysis) · [Car price prediction](https://github.com/Bhatti89/Car_Price_Prediction)
+#### Data analytics and Power BI
+
+| Project | What it does | Highlights |
+| --- | --- | --- |
+| **[CardLens](https://github.com/Bhatti89/cardlens)** | Credit card portfolio analytics: segments, risk tests, collections queue and management reports | 10,293 cardholders · 13 data quality checks · Power BI report |
+| **[Threadline](https://github.com/Bhatti89/threadline)** | Fashion e-commerce analytics that audits the data first: returns desk, buy plan and ask-the-data | Found 4 of 18 columns made up · 10-page Power BI report |
 
 ### Tools I use
 
