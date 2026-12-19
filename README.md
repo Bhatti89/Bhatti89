@@ -14,7 +14,7 @@ I test every model on data it never saw during training and write the numbers do
 
 ### Projects
 
-Each repository has the results, screenshots and architecture. The code is private; if you are hiring, email me and I will walk you through it.
+Each repository has the core code (models, pipelines and evaluation) with the results and screenshots. The web apps, data and trained weights stay private, and Maya is fully private.
 
 | Project | What it does | Highlights |
 | --- | --- | --- |
