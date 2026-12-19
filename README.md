@@ -14,7 +14,7 @@ I test every model on data it never saw during training and write the numbers do
 
 ### Projects
 
-Each repository has the results, screenshots and architecture. The source code is private; I'm happy to walk through it in an interview.
+Each repository has the results, screenshots and architecture. The code is private; if you are hiring, email me and I will walk you through it.
 
 | Project | What it does | Highlights |
 | --- | --- | --- |
